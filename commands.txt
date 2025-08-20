@@ -18,4 +18,4 @@ command for adding all staged files to local repository
 >git commit -m "commit message"
 
 command for list config
->git config --list
+>git config --list 
