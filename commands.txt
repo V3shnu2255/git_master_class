@@ -1,0 +1,18 @@
+
+command for initializing 
+>git init
+
+command for adding username
+>git config --global user.name "username"
+
+command for adding user email
+>git config --global user.email "user@gmail.com"
+
+command for checking untracked files
+>git status
+ 
+command for adding git
+>git add-A (where A is used to add all the files in the folder)
+
+command to commit git
+>git commit -m
