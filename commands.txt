@@ -19,3 +19,13 @@ command for adding all staged files to local repository
 
 command for list config
 >git config --list 
+
+command for adding remote repository
+>git remote add orgin remote_path
+
+command for lifting remote
+>git remote -v
+
+command for adding changes in local repo to remote repo
+>git push -u remote_name branch_name
+eg: git push -u luminar master
